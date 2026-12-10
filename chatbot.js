@@ -445,7 +445,11 @@
     '.tab .ft{padding:14px max(24px,calc((100% - 860px)/2))}' +
     '.tab .in{font-size:18px;padding:14px 16px}.tab .send{font-size:17px;padding:0 26px;min-height:54px}' +
     '.tab .lang .av{width:130px;height:130px}.tab .lang h2{font-size:32px}.tab .lang p{font-size:17px}' +
-    '.tab .lgrid{max-width:560px;gap:14px}.tab .lb{font-size:22px;min-height:84px}';
+    '.tab .lgrid{max-width:560px;gap:14px}.tab .lb{font-size:22px;min-height:84px}' +
+    /* タブレット用の画面をスマホで開いたとき：見出しの名前が隠れないよう、ボタンを小さくして言語ボタンは地球儀だけにする */
+    '@media(max-width:600px){.tab .hd{padding:10px 12px;gap:8px}.tab .hd .tt{font-size:16px}.tab .hd small{font-size:11.5px}.tab .hd .av{width:40px;height:40px}.tab .ib{height:36px;font-size:13px;padding:0 10px}.tab .lbtn span{display:none}.tab .lbtn .gl{width:18px;height:18px}.tab .log{padding:14px 12px;gap:10px}.tab .m{font-size:15.5px;padding:10px 13px}.tab .av{width:38px;height:38px}.tab .chips{margin-left:46px;gap:6px}.tab .chip{font-size:14.5px;padding:9px 14px;min-height:42px}.tab .ft{padding:10px}.tab .in{font-size:16px;padding:10px 12px}.tab .send{font-size:14px;padding:0 18px;min-height:44px}.tab .lang .av{width:96px;height:96px}.tab .lang h2{font-size:24px}.tab .lang p{font-size:14px}.tab .lb{font-size:17px;min-height:64px}}' +
+    /* サイト版をとても狭い画面で開いたとき */
+    '@media(max-width:360px){.lbtn span{display:none}}';
 
   var GLOBE = '<svg class="gl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>';
   var CHEV = '<svg class="cv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
