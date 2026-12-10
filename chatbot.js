@@ -126,13 +126,13 @@
       kw: { ja: ['合宿', '部活', 'すぽーつ', '遠征', '学生', '高校', '中学', 'ちーむ'], en: ['camp', 'training', 'team', 'club', 'student', 'school', 'sports'] } },
 
     /* --- 滞在中のこと --- */
-    { id: 's1', cat: 'stay', top: 1, chk: true,
+    { id: 's1', cat: 'stay', top: 1,
       q: { ja: 'チェックイン・チェックアウトの時間は？', en: 'What are the check-in and check-out times?' },
       a: {
-        ja: 'チェックインは【要確認：〇時から】、チェックアウトは【要確認：〇時まで】です。\n時間の変更をご希望の場合は、お気軽にご相談ください。',
-        en: 'Check-in is from [to be confirmed], and check-out is by [to be confirmed].\nIf you would like to change these times, please feel free to ask us.'
+        ja: 'チェックインは15:00から、チェックアウトは10:00までです。\n到着予定の時間は、前もってお知らせください。宮古島にはスタッフが常駐していますので、フライトの時間に合わせたご相談もお気軽にどうぞ（お電話：{tel}／[公式LINE]({line})）。',
+        en: 'Check-in is from 15:00 (3 PM), and check-out is by 10:00 (10 AM).\nPlease let us know your expected arrival time in advance. Our staff live on Miyakojima, so feel free to ask us if you would like to arrange the time around your flight (Phone: 0980-79-9233, from outside Japan: +81-980-79-9233 / [LINE]({line})).'
       },
-      kw: { ja: ['ちぇっくいん', 'ちぇっくあうと', '何時', '時間', '到着', 'あーりー', 'れいと', '遅く'], en: ['check-in', 'check in', 'checkin', 'check-out', 'check out', 'checkout', 'what time', 'arrive', 'early', 'late'] } },
+      kw: { ja: ['ちぇっくいん', 'ちぇっくあうと', '何時', '時間', '到着', 'あーりー', 'れいと', '遅く', '早く', 'ふらいと', '飛行機'], en: ['check-in', 'check in', 'checkin', 'check-out', 'check out', 'checkout', 'what time', 'arrive', 'arrival', 'early', 'late', 'flight'] } },
     { id: 's2', cat: 'stay', top: 1,
       q: { ja: 'バルコニーに出てもいい？', en: 'Can we go out on the balcony?' },
       a: {
