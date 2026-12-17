@@ -400,6 +400,10 @@
   function ask(text) {
     say(text, 'me');
     var r = search(text, L);
+    /* 今の言語で見つからないときは、ほかの言語の言葉でも探す（英語画面で日本語を入力した場合など） */
+    if (!r.length) {
+      LANGS.forEach(function (l) { if (!r.length && l.ready && l.id !== L) r = search(text, l.id); });
+    }
     track('free', text);
     if (r.length && (r.length === 1 || r[0].s >= r[1].s * 1.5) && r[0].s >= 6) {
       answer(r[0].x, true);
