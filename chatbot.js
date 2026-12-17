@@ -147,25 +147,25 @@
         en: 'We\'re sorry, but barbecues are not allowed because the villa is close to the sea and the wind is strong.\nWe do have portable gas stoves and hot plates, and many guests enjoy cooking hot pot or Okinawan chanpuru (stir-fry) indoors.'
       },
       kw: { ja: ['ばーべきゅー', 'bbq', '焼肉', '炭', '火', 'こんろ', 'ほっとぷれーと', '鍋'], en: ['bbq', 'barbecue', 'grill', 'charcoal', 'stove', 'hot plate', 'hotpot', 'hot pot'] } },
-    { id: 's4', cat: 'stay', top: 1, chk: true,
+    { id: 's4', cat: 'stay', top: 1,
       q: { ja: 'チェックアウトのときにすることは？', en: 'What should we do when we check out?' },
       a: {
-        ja: 'チェックアウトの際は、次のことをお願いいたします。\n【要確認：例）エアコン・照明を消す、窓の戸締まり、ゴミをまとめる、鍵の返却方法】\nご協力ありがとうございます。',
-        en: 'When you check out, please do the following:\n[To be confirmed: e.g. turn off the air conditioners and lights, lock the windows, gather the trash, how to return the key]\nThank you for your cooperation.'
+        ja: 'チェックアウトは10:00までにお願いいたします。お帰りの際は、次のことをお願いいたします。\n・使ったシーツやタオルははがして、ゆんたくスペースにまとめて置いてください。\n・エアコンを切ってください。\n・玄関の鍵をかけて、鍵をキーボックスに戻してください。\nご協力ありがとうございます。またのお越しをお待ちしております。',
+        en: 'Please check out by 10:00 AM. Before you leave, please:\n・Remove the used sheets and towels and leave them together in the yuntaku (common) space.\n・Turn off the air conditioners.\n・Lock the front door and return the key to the key box.\nThank you for your cooperation. We hope to see you again.'
       },
       kw: { ja: ['ちぇっくあうと', '帰る', '出発', '退室', '鍵', 'かぎ', '戸締', '片付け'], en: ['check out', 'checkout', 'check-out', 'leave', 'leaving', 'key', 'departure'] } },
-    { id: 's5', cat: 'stay', chk: true,
+    { id: 's5', cat: 'stay',
       q: { ja: 'ゴミはどうすればいい？', en: 'What should we do with the trash?' },
       a: {
-        ja: 'ゴミは【要確認：分け方（燃えるゴミ・缶・びん・ペットボトルなど）と置き場所】にお願いいたします。',
-        en: 'Please put your trash [to be confirmed: how to separate it (burnable, cans, bottles, PET bottles, etc.) and where to leave it].'
+        ja: 'ゴミの分別にご協力をお願いいたします。ゴミ袋は、キッチンのシンク下のかごに入っています。\n【燃やせるゴミ】生ゴミ（水気をよく切ってください）・発泡スチロール・布製品・プラスチック類\n【資源ゴミ】缶・びん・ペットボトルをそれぞれ分けてください（ペットボトルのキャップとラベルは燃やせるゴミへ）\n分別したゴミは、まとめて室内に置いておいてください。清掃のときに回収いたします。ゴミ袋が複数になる場合は、中身が分かるよう透明の袋をお使いください。\n連泊で生ゴミがたまった場合は、屋外の洗濯機のまわりに置いていただいてもかまいません。ゴミ出しのカレンダーと場所は、冷蔵庫の横に貼ってある資料をご覧ください。',
+        en: 'Thank you for helping us separate the trash. Trash bags are in the basket under the kitchen sink.\n[Burnable] Food scraps (please drain well), styrofoam, fabric, plastics\n[Recyclable] Please separate cans, glass bottles and PET bottles (PET bottle caps and labels go in burnable trash).\nPlease leave the sorted trash together inside the villa. We will collect it when we clean. If you have several bags, please use clear bags so the contents can be seen.\nIf food waste builds up during a longer stay, you may leave it outside near the washing machine. The garbage collection calendar and location are posted next to the refrigerator.'
       },
       kw: { ja: ['ごみ', '分別', '捨て', '缶', 'びん', 'ぺっとぼとる'], en: ['trash', 'garbage', 'rubbish', 'waste', 'recycl', 'bin '] } },
-    { id: 's6', cat: 'stay', chk: true,
+    { id: 's6', cat: 'stay',
       q: { ja: 'Wi-Fiは使える？', en: 'Is there Wi-Fi?' },
       a: {
-        ja: 'はい、Wi-Fiをお使いいただけます。\n接続先とパスワードは【要確認：館内のどこに貼ってあるか】でご確認ください。',
-        en: 'Yes, Wi-Fi is available.\nYou can find the network name and password [to be confirmed: where it is posted in the villa].'
+        ja: 'はい、Wi-Fiをお使いいただけます。\n接続先（SSID）とパスワードは、館内のハウスブックの「WiFi／駐車場のご案内」のページに記載しています。',
+        en: 'Yes, Wi-Fi is available.\nThe network name (SSID) and password are in the house book in the villa, on the "WiFi / Parking lot Information" page.'
       },
       kw: { ja: ['wifi', 'わいふぁい', 'いんたーねっと', 'ねっと', 'ぱすわーど', '電波'], en: ['wifi', 'wi-fi', 'internet', 'password', 'network'] } },
     { id: 's7', cat: 'stay',
@@ -252,8 +252,8 @@
     { id: 'a3', cat: 'acc', top: 1,
       q: { ja: '駐車場はある？', en: 'Is there parking?' },
       a: {
-        ja: 'はい、4台まで駐車できます。',
-        en: 'Yes, there is parking for up to 4 cars.'
+        ja: 'はい、4台まで駐車できます。ご自由にお使いください。\n近隣の方の通り道にもなっていますので、人が通れるスペースは空けて駐車してください。',
+        en: 'Yes, there is parking for up to 4 cars. Feel free to use it.\nAs this is also a path for our neighbors, please leave enough space for people to walk through.'
       },
       kw: { ja: ['駐車', 'ちゅうしゃ', '車', 'ぱーきんぐ', '何台'], en: ['parking', 'park ', 'car ', 'cars'] } },
 
@@ -689,6 +689,10 @@
   function ask(text) {
     say(text, 'me');
     var r = search(text, L);
+    /* 今の言語で見つからないときは、ほかの言語の言葉でも探す（英語画面で日本語を入力した場合など） */
+    if (!r.length) {
+      LANGS.forEach(function (l) { if (!r.length && l.ready && l.id !== L) r = search(text, l.id); });
+    }
     track('free', text);
     if (r.length && (r.length === 1 || r[0].s >= r[1].s * 1.5) && r[0].s >= 6) {
       answer(r[0].x, true);
