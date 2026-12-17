@@ -123,10 +123,10 @@
     { id: 's4', cat: 'stay', top: 1,
       q: { ja: 'チェックアウトのときにすることは？', en: 'What should we do when we check out?' },
       a: {
-        ja: 'チェックアウトは10:00までにお願いいたします。お帰りの際は、次のことをお願いいたします。\n・使ったシーツやタオルははがして、ゆんたくスペースにまとめて置いてください。\n・エアコンを切ってください。\n・玄関の鍵をかけて、鍵をキーボックスに戻してください。\nご協力ありがとうございます。またのお越しをお待ちしております。',
-        en: 'Please check out by 10:00 AM. Before you leave, please:\n・Remove the used sheets and towels and leave them together in the yuntaku (common) space.\n・Turn off the air conditioners.\n・Lock the front door and return the key to the key box.\nThank you for your cooperation. We hope to see you again.'
+        ja: 'チェックアウトは10:00までにお願いいたします。お帰りの際は、次のことをお願いいたします。\n①宿泊者全員の名簿をご記入ください（外国籍の方は、パスポート番号または在留カード番号もご記入ください）。\n②使ったシーツ・枕カバー・布団・タオルケット・タオル類はすべてはがして、2階の大広間の赤枠の場所にまとめて置いてください。\n③使ったエアコンと電気は、すべて消してください。\n④玄関の鍵を必ずかけて、鍵をキーボックスに戻してください。\nお忘れ物がないかも、あわせてご確認ください。ご協力ありがとうございます。またのお越しをお待ちしております。',
+        en: 'Please check out by 10:00 AM. Before you leave, please:\n1. Fill out the guest register for all guests (foreign nationals, please also write your passport or residence card number).\n2. Remove all used sheets, pillowcases, futons, blankets and towels, and leave them together in the area marked with a red frame in the large hall on the 2nd floor.\n3. Turn off all air conditioners and lights you used.\n4. Lock the front door and return the key to the key box.\nPlease also check that you have not left anything behind. Thank you, and we hope to see you again.'
       },
-      kw: { ja: ['ちぇっくあうと', '帰る', '出発', '退室', '鍵', 'かぎ', '戸締', '片付け'], en: ['check out', 'checkout', 'check-out', 'leave', 'leaving', 'key', 'departure'] } },
+      kw: { ja: ['ちぇっくあうと', '帰る', '出発', '退室', '鍵', 'かぎ', '戸締', '片付け', 'しーつ', '名簿', 'めいぼ', '布団', '片付け', '帰り'], en: ['check out', 'checkout', 'check-out', 'leave', 'leaving', 'key', 'departure'] } },
     { id: 's5', cat: 'stay',
       q: { ja: 'ゴミはどうすればいい？', en: 'What should we do with the trash?' },
       a: {
@@ -144,10 +144,10 @@
     { id: 's7', cat: 'stay',
       q: { ja: '虫は多い？', en: 'Are there many insects?' },
       a: {
-        ja: '伊良部島は豊かな自然に囲まれた島のため、季節によっては虫が多く出ることがあります。玄関に蚊取り線香と殺虫剤をご用意していますので、必要に応じてお使いください。\nなお、ヤモリは蚊などの虫を食べてくれるので、沖縄では人気者です。',
-        en: 'Irabu Island is surrounded by unspoiled nature, so there can be a lot of insects in some seasons. Mosquito coils and insect spray are available at the entrance. Please use them as needed.\nBy the way, geckos eat mosquitoes and other insects, so they are popular in Okinawa.'
+        ja: '宮古島・伊良部島には、一年を通して虫がいます。また、この宿は昔の窓や建具をそのまま使っているため、建物のつくり上、虫が入ってくることがございます。\n・外出の際は、窓や玄関の戸締まりをお願いいたします。\n・夜はカーテンを下ろしてお過ごしください（明かりに虫が集まります）。\n・玄関の棚に殺虫剤をご用意しています。スタッフが常駐していないため、虫が出たときはお客様ご自身でのご対応をお願いいたします。\n殺虫剤がなくなった場合は、お電話（{tel}）か[公式LINE]({line})でお知らせください。補充いたします。お急ぎで近くのお店で購入された場合は、お知らせいただければ費用をお返しします。',
+        en: 'There are insects on Miyako and Irabu all year round. This villa also keeps its original old windows and fittings, so some insects may get in because of the structure of the building.\n・Please lock the windows and front door when you go out.\n・At night, please lower the curtains (lights attract insects).\n・Insect spray is on the shelf at the entrance. As there are no staff on site, please deal with insects yourselves.\nIf the insect spray runs out, please call us at 0980-79-9233 or contact us on [LINE]({line}) and we will refill it. If you buy some at a nearby shop in a hurry, let us know and we will refund the cost.'
       },
-      kw: { ja: ['虫', '蚊', 'ごきぶり', '蚊取', '殺虫', 'やもり'], en: ['insect', 'bug', 'mosquito', 'cockroach', 'gecko', 'spray'] } },
+      kw: { ja: ['虫', '蚊', 'ごきぶり', '蚊取', '殺虫', 'やもり', '虫が', '虫除', '殺虫', 'むし'], en: ['insect', 'bug', 'mosquito', 'cockroach', 'gecko', 'spray'] } },
     { id: 's8', cat: 'stay',
       q: { ja: '近くに病院はある？', en: 'Is there a hospital nearby?' },
       a: {
@@ -157,6 +157,62 @@
       kw: { ja: ['病院', '診療所', '医者', 'けが', '怪我', '体調', '熱', '救急', '薬', '119'], en: ['hospital', 'clinic', 'doctor', 'injur', 'sick', 'ill ', 'fever', 'emergency', 'ambulance', 'medical'] } },
 
     /* --- お部屋・設備 --- */
+    { id: 's9', cat: 'stay',
+      q: { ja: 'タバコは吸える？', en: 'Can we smoke?' },
+      a: {
+        ja: '建物の中は禁煙です（加熱式タバコ・電子タバコも含みます）。おたばこは、玄関の外の灰皿をご利用ください。',
+        en: 'Smoking is not allowed inside the building (including heated tobacco and e-cigarettes). Please use the ashtray outside the front door.'
+      },
+      kw: { ja: ['たばこ', 'タバコ', '煙草', '喫煙', '禁煙', '灰皿', 'あいこす', '電子たばこ'], en: ['smok', 'cigarette', 'tobacco', 'ashtray', 'vape', 'iqos'] } },
+    { id: 's10', cat: 'stay',
+      q: { ja: 'ペットと泊まれる？', en: 'Can we bring pets?' },
+      a: {
+        ja: '申し訳ございませんが、ペットを連れてのご利用はご遠慮いただいております。',
+        en: 'We are sorry, but pets are not allowed.'
+      },
+      kw: { ja: ['ぺっと', '犬', 'いぬ', '猫', 'ねこ', '動物', '犬を', '犬と', 'いぬ', 'ねこ', '猫と', 'わんちゃん'], en: ['pet', 'dog', 'cat', 'animal'] } },
+    { id: 's11', cat: 'stay',
+      q: { ja: '泊まらない友人を呼んでもいい？', en: 'Can friends who are not staying visit us?' },
+      a: {
+        ja: 'ご宿泊の方以外の施設のご利用は、22時までとさせていただいております。\nお申し出のないまま宿泊人数が増えた場合は、お一人につき3,900円を申し受けますので、人数が変わるときは事前にご連絡ください。',
+        en: 'Visitors who are not staying with us may use the villa until 10:00 PM.\nIf more people stay overnight than were registered, we will charge 3,900 yen per extra person, so please let us know in advance if your group size changes.'
+      },
+      kw: { ja: ['友人', '友達', 'ともだち', '来客', '訪問', '遊びに', '呼んで', '人数が増'], en: ['visitor', 'friend', 'guest who', 'come over', 'visit us'] } },
+    { id: 's12', cat: 'stay',
+      q: { ja: '夜に外で飲んだり花火をしてもいい？', en: 'Can we drink outside at night or do fireworks?' },
+      a: {
+        ja: 'ご近所への配慮のため、夜21時以降の屋外での飲食はご遠慮ください。\nまた、敷地内での花火はできません。ご理解とご協力をお願いいたします。',
+        en: 'Out of consideration for our neighbors, please do not eat or drink outdoors after 9:00 PM.\nFireworks are not allowed on the premises. Thank you for your understanding.'
+      },
+      kw: { ja: ['花火', 'はなび', '騒音', 'うるさ', '夜に外', '外で飲', '屋外', '近所', '花火'], en: ['firework', 'noise', 'loud', 'outside at night', 'drink outside', 'neighbor'] } },
+    { id: 's13', cat: 'stay',
+      q: { ja: '忘れ物をしたら？', en: 'What if we leave something behind?' },
+      a: {
+        ja: 'チェックアウトの前に、お忘れ物がないか必ずご確認ください。\n・食品のお忘れ物は、その日のうちに処分いたします。\n・そのほかのお忘れ物は1か月保管し、その間に現地でお渡しできなかった場合は処分いたします。\n郵送は基本的にお受けしておりませんが、どうしてもの場合は着払いで対応いたします。お電話（{tel}）か[公式LINE]({line})でご連絡ください。',
+        en: 'Please check that you have not left anything behind before you check out.\n・Food left behind is thrown away the same day.\n・Other items are kept for one month. If they are not picked up at the villa during that time, they will be disposed of.\nAs a rule we do not mail items, but if it is really necessary we can send them cash on delivery. Please call us at 0980-79-9233 or contact us on [LINE]({line}).'
+      },
+      kw: { ja: ['忘れ物', 'わすれもの', '落とし物', '置き忘れ', '郵送', '送って'], en: ['left behind', 'forgot', 'forgotten', 'lost item', 'lost and found', 'mail it'] } },
+    { id: 's14', cat: 'stay',
+      q: { ja: '鍵はどうなっている？', en: 'How does the key work?' },
+      a: {
+        ja: '玄関のポストの横にキーボックスがあり、その中に玄関の鍵が入っています。キーボックスの開け方は、館内のハウスブックでご案内しています。\n外出の際は、鍵をなくさないよう、毎回キーボックスに戻してください。戻したあとは、ダイヤルの番号を適当な数字にずらしてください。\n室内は土足禁止です。外靴を脱いでお上がりください。',
+        en: 'There is a key box next to the mailbox by the front door, and the front door key is inside it. How to open the key box is explained in the house book in the villa.\nWhen you go out, please return the key to the key box every time so it does not get lost, then turn the dial to random numbers.\nPlease take off your outdoor shoes inside the villa.'
+      },
+      kw: { ja: ['鍵', 'かぎ', 'きーぼっくす', 'キーボックス', '暗証', '開け方', '入れない', '土足', '靴', '鍵を', '鍵の', '鍵が'], en: ['key', 'key box', 'lock', 'unlock', 'code', 'door', 'shoes'] } },
+    { id: 's15', cat: 'stay',
+      q: { ja: '物を壊してしまったら？困ったときの連絡先は？', en: 'Who should we contact if something breaks or we need help?' },
+      a: {
+        ja: '施設の物を壊したりなくしたりした場合や、設備で困ったことがある場合は、お電話（{tel}）か[公式LINE]({line})でお知らせください。お電話は5回目のコールからスタッフの携帯に転送されます。\n状況によっては修繕費をお願いすることがございますので、大切にご利用ください。ガラスや陶器を割ってしまった場合は、資源ゴミとして分けてください。',
+        en: 'If you break or lose something, or have any trouble with the facilities, please call us at 0980-79-9233 (Japanese only; after the 5th ring the call is forwarded to a staff mobile phone) or contact us on [LINE]({line}).\nRepair costs may be charged depending on the situation, so please handle things with care. If you break glass or ceramics, please put the pieces in the recyclable trash.'
+      },
+      kw: { ja: ['壊', 'こわし', '割って', '割れ', '破損', '紛失', 'なくし', '故障', '困った', '連絡先', '緊急', '壊し', '壊れ'], en: ['broke', 'broken', 'damage', 'lost', 'not working', 'trouble', 'emergency contact'] } },
+    { id: 's16', cat: 'stay',
+      q: { ja: '地震や火事のときは？', en: 'What should we do in an earthquake or fire?' },
+      a: {
+        ja: '地震や火事などの災害が起きたときは、まずご自身の安全を確保してください。\n・避難場所：前里添多目的共同利用施設（宮古島市伊良部前里添536）\n・[伊良部地区のハザードマップ](https://www.city.miyakojima.lg.jp/kurashi/bousai/bousaijyouhou/files/irabu.pdf)\n・消防・救急：119／警察：110\n消火器と火災報知器の使い方は、館内のハウスブックに載っています。',
+        en: 'In an earthquake, fire or other disaster, please make sure you are safe first.\n・Evacuation site: Maezato Multi-Purpose Shared Facility (536 Maezato, Irabu, Miyakojima City)\n・[Hazard map for the Irabu area (Japanese)](https://www.city.miyakojima.lg.jp/kurashi/bousai/bousaijyouhou/files/irabu.pdf)\n・Fire / ambulance: 119, Police: 110\nHow to use the fire extinguishers and fire alarms is explained in the house book in the villa.'
+      },
+      kw: { ja: ['地震', '火事', '火災', '災害', '避難', '津波', '台風', 'はざーど', '消火器'], en: ['earthquake', 'fire', 'disaster', 'evacuat', 'tsunami', 'typhoon', 'hazard', 'extinguisher'] } },
     { id: 'r1', cat: 'room', top: 1,
       q: { ja: 'どんなお部屋がある？', en: 'What rooms are there?' },
       a: {
@@ -181,10 +237,10 @@
     { id: 'r4', cat: 'room', top: 1,
       q: { ja: 'タオル・アメニティはある？持ち物は？', en: 'Are towels and toiletries provided? What should we bring?' },
       a: {
-        ja: 'フェイスタオル・バスタオル・歯ブラシを人数分ご用意しています。シャンプー・リンス・ボディソープ・ドライヤーもございます。\n※合宿プランの場合、タオルと歯ブラシは各自でご持参ください。\n洗濯機と乾燥機は無料で使えます。シュノーケルなどのマリングッズも、ご宿泊の方は無料でお借りいただけます。',
-        en: 'We provide face towels, bath towels and toothbrushes for each guest. Shampoo, conditioner, body soap and a hair dryer are also available.\n*With the training camp plan, please bring your own towels and toothbrushes.\nThe washing machine and dryer are free to use, and guests can borrow snorkel gear and other marine equipment for free.'
+        ja: 'フェイスタオル・バスタオル・歯ブラシを人数分ご用意しています。シャンプー・リンス・ボディソープ・ドライヤーもございます。\n※合宿プランの場合、タオルと歯ブラシは各自でご持参ください。\n洗濯機と乾燥機は無料で使えます。シュノーケルなどのマリングッズも、ご宿泊の方は無料でお借りいただけます。\n必要な備品は、玄関の赤枠のスペースと、大広間のカーテンロールの中に入っています。',
+        en: 'We provide face towels, bath towels and toothbrushes for each guest. Shampoo, conditioner, body soap and a hair dryer are also available.\n*With the training camp plan, please bring your own towels and toothbrushes.\nThe washing machine and dryer are free to use, and guests can borrow snorkel gear and other marine equipment for free.\nSupplies are in the red-framed space by the entrance and inside the curtain roll in the large hall.'
       },
-      kw: { ja: ['たおる', 'あめにてぃ', '歯ぶらし', 'しゃんぷー', 'りんす', 'ぼでぃそーぷ', 'どらいやー', '持ち物', '持っていく', '準備'], en: ['towel', 'amenit', 'toiletr', 'toothbrush', 'shampoo', 'soap', 'dryer', 'hair dryer', 'bring', 'pack'] } },
+      kw: { ja: ['たおる', 'あめにてぃ', '歯ぶらし', 'しゃんぷー', 'りんす', 'ぼでぃそーぷ', 'どらいやー', '持ち物', '持っていく', '準備', '備品'], en: ['towel', 'amenit', 'toiletr', 'toothbrush', 'shampoo', 'soap', 'dryer', 'hair dryer', 'bring', 'pack'] } },
     { id: 'r5', cat: 'room',
       q: { ja: 'キッチンで料理できる？', en: 'Can we cook in the kitchen?' },
       a: {
@@ -231,6 +287,13 @@
       kw: { ja: ['駐車', 'ちゅうしゃ', '車', 'ぱーきんぐ', '何台'], en: ['parking', 'park ', 'car ', 'cars'] } },
 
     /* --- 周辺・おすすめ --- */
+    { id: 'a4', cat: 'acc',
+      q: { ja: 'タクシーや運転代行は呼べる？', en: 'Can we call a taxi or a designated driver?' },
+      a: {
+        ja: 'はい。伊良部島を中心に走っているタクシー会社は次のとおりです。\n・開発タクシー：0980-78-3774\n・新生タクシー：0980-78-3326\n宮古島のタクシー会社もご利用いただけます（まるちくタクシー 0980-72-2005／協栄タクシー 0980-72-0799／太平タクシー 0980-72-2717／でいごタクシー 0980-74-2053）。\nお酒を飲んだあとの運転代行は、うるか運転代行（090-1948-5310）、運転代行SANSAN（090-6864-3300）、運転代行TOMORI（090-3796-5171）がございます。',
+        en: 'Yes. These taxi companies mainly serve Irabu Island:\n・Kaihatsu Taxi: 0980-78-3774\n・Shinsei Taxi: 0980-78-3326\nYou can also use taxis from Miyako Island (Maruchiku Taxi 0980-72-2005 / Kyoei Taxi 0980-72-0799 / Taihei Taxi 0980-72-2717 / Deigo Taxi 0980-74-2053).\nIf you have been drinking, designated driver (daiko) services are available: Uruka 090-1948-5310, SANSAN 090-6864-3300, TOMORI 090-3796-5171. Most companies speak Japanese only.'
+      },
+      kw: { ja: ['たくしー', 'タクシー', '代行', '運転代行', '飲んだ'], en: ['taxi', 'cab', 'designated driver', 'daiko', 'drunk'] } },
     { id: 'o1', cat: 'osusume', top: 1,
       q: { ja: '近くにスーパー・コンビニはある？', en: 'Is there a supermarket or convenience store nearby?' },
       a: {
