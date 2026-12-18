@@ -432,7 +432,7 @@
     '*{box-sizing:border-box;font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","Noto Sans JP","Noto Sans TC","Noto Sans KR","Yu Gothic",Meiryo,sans-serif;letter-spacing:.02em}' +
     'button{font:inherit}' +
     /* 右下の「チャットで相談」ボタン */
-    '.btn{position:fixed;right:20px;bottom:24px;z-index:2147483000;display:flex;align-items:center;gap:10px;height:66px;padding:0 22px 0 8px;border:0;border-radius:64px;background:' + T + ';color:' + B + ';cursor:pointer;box-shadow:0 6px 18px rgba(27,29,54,.25),inset 0 0 0 1.5px ' + G + ';transition:transform .2s}' +
+    '.btn{position:fixed;right:20px;bottom:var(--sc-bottom,24px);transition:bottom .25s;z-index:2147483000;display:flex;align-items:center;gap:10px;height:66px;padding:0 22px 0 8px;border:0;border-radius:64px;background:' + T + ';color:' + B + ';cursor:pointer;box-shadow:0 6px 18px rgba(27,29,54,.25),inset 0 0 0 1.5px ' + G + ';transition:transform .2s}' +
     '.btn::after{content:"";position:absolute;right:34px;bottom:-11px;border-style:solid;border-width:12px 0 0 14px;border-color:' + T + ' transparent transparent transparent}' +
     '.btn:hover{transform:translateY(-2px)}' +
     '.btn .av{width:52px;height:52px;border:3px solid #fff}' +
@@ -494,7 +494,7 @@
     '.lx{position:absolute;top:10px;right:10px;background:none;border:0;font-size:26px;color:#5f5946;cursor:pointer;width:44px;height:44px}' +
     '.win{position:fixed}' +
     '.body{position:relative;flex:1;display:flex;flex-direction:column;min-height:0}' +
-    '@media(max-width:520px){.win{right:0;bottom:0;width:100%;height:100%;border-radius:0}.btn{right:12px;bottom:16px;height:58px;padding:0 16px 0 6px}.btn .av{width:46px;height:46px}.bt b{font-size:15px}.bt small{font-size:11px}}' +
+    '@media(max-width:520px){.win{right:0;bottom:0;width:100%;height:100%;border-radius:0}.btn{right:12px;bottom:var(--sc-bottom-sp,16px);height:58px;padding:0 16px 0 6px}.btn .av{width:46px;height:46px}.bt b{font-size:15px}.bt small{font-size:11px}}' +
     /* タブレット用（全画面・大きい文字） */
     '.tab .win{inset:0;width:100%;height:100%;border-radius:0;box-shadow:none}' +
     '.tab .hd{padding:16px 24px}' +
