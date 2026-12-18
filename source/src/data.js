@@ -65,10 +65,10 @@
     { id: 'y3', cat: 'yoyaku', top: 1,
       q: { ja: '支払い方法は？', en: 'How do I pay?' },
       a: {
-        ja: 'ご予約確定後にお送りするお振込先へ、事前に銀行振込でお支払いいただきます。お振込みの期限は、お申し込みから1週間以内が目安です。ご都合に合わせて調整いたしますので、お気軽にご相談ください。\nなお、現地でのお支払いは基本的に行っておりません。',
-        en: 'Please pay in advance by bank transfer. We will send you our bank details after your booking is confirmed. As a guide, please complete the transfer within one week of booking. If this is difficult, please let us know and we will adjust the deadline.\nAs a rule, we do not accept payment at the villa.'
+        ja: 'お支払いは、事前の銀行振込またはクレジットカード決済で承っております。\n・銀行振込：ご予約確定後にお送りするお振込先へお振込みください。\n・クレジットカード：ご予約確定後に、決済用のQRコードを事前にお送りいたします。\nお支払いの期限は、お申し込みから1週間以内が目安です。ご都合に合わせて調整いたしますので、お気軽にご相談ください。\nなお、現地でのお支払いは基本的に行っておりません。',
+        en: 'Please pay in advance by bank transfer or credit card.\n・Bank transfer: We will send you our bank details after your booking is confirmed.\n・Credit card: We will send you a QR code for card payment in advance after your booking is confirmed.\nAs a guide, please complete payment within one week of booking. If this is difficult, please let us know and we will adjust the deadline.\nAs a rule, we do not accept payment at the villa.'
       },
-      kw: { ja: ['支払', '払い', '振込', '振り込', '入金', 'かーど', 'くれじっと', '現金', '決済', '前払い', '期限'], en: ['pay', 'bank', 'transfer', 'card', 'credit', 'cash', 'deadline'] } },
+      kw: { ja: ['支払', '払い', '振込', '振り込', '入金', 'かーど', 'くれじっと', '現金', '決済', '前払い', '期限', 'QR', 'きゅーあーる', 'カード'], en: ['pay', 'bank', 'transfer', 'card', 'credit', 'cash', 'deadline'] } },
     { id: 'y4', cat: 'yoyaku', top: 1,
       q: { ja: 'キャンセル料は？', en: 'What is the cancellation policy?' },
       a: {
@@ -102,10 +102,10 @@
     { id: 's1', cat: 'stay', top: 1,
       q: { ja: 'チェックイン・チェックアウトの時間は？', en: 'What are the check-in and check-out times?' },
       a: {
-        ja: 'チェックインは15:00から、チェックアウトは10:00までです。\n到着予定の時間は、前もってお知らせください。宮古島にはスタッフが常駐していますので、フライトの時間に合わせたご相談もお気軽にどうぞ（お電話：{tel}／[公式LINE]({line})）。',
-        en: 'Check-in is from 15:00 (3 PM), and check-out is by 10:00 (10 AM).\nPlease let us know your expected arrival time in advance. Our staff live on Miyakojima, so feel free to ask us if you would like to arrange the time around your flight (Phone: 0980-79-9233, from outside Japan: +81-980-79-9233 / [LINE]({line})).'
+        ja: 'チェックインは15:00から、チェックアウトは10:00までです。\nキーボックスを設置しておりますので、基本的にはセルフチェックインとなります。\nスタッフは宮古島におりますので、お困りごとがありましたらお気軽にご相談ください。到着予定の時間やフライトに合わせたご相談も承ります（お電話：{tel}／[公式LINE]({line})）。',
+        en: 'Check-in is from 15:00 (3 PM), and check-out is by 10:00 (10 AM).\nThere is a key box at the villa, so check-in is basically self check-in.\nOur staff are on Miyakojima, so please feel free to contact us if you need any help. We can also help with your arrival time or plans around your flight (Phone: 0980-79-9233, from outside Japan: +81-980-79-9233 / [LINE]({line})).'
       },
-      kw: { ja: ['ちぇっくいん', 'ちぇっくあうと', '何時', '時間', '到着', 'あーりー', 'れいと', '遅く', '早く', 'ふらいと', '飛行機'], en: ['check-in', 'check in', 'checkin', 'check-out', 'check out', 'checkout', 'what time', 'arrive', 'arrival', 'early', 'late', 'flight'] } },
+      kw: { ja: ['ちぇっくいん', 'ちぇっくあうと', '何時', '時間', '到着', 'あーりー', 'れいと', '遅く', '早く', 'ふらいと', '飛行機', 'セルフ', 'せるふ', 'スタッフ'], en: ['check-in', 'check in', 'checkin', 'check-out', 'check out', 'checkout', 'what time', 'arrive', 'arrival', 'early', 'late', 'flight'] } },
     { id: 's2', cat: 'stay', top: 1,
       q: { ja: 'バルコニーに出てもいい？', en: 'Can we go out on the balcony?' },
       a: {
@@ -174,8 +174,8 @@
     { id: 's11', cat: 'stay',
       q: { ja: '泊まらない友人を呼んでもいい？', en: 'Can friends who are not staying visit us?' },
       a: {
-        ja: 'ご宿泊の方以外の施設のご利用は、22時までとさせていただいております。\nお申し出のないまま宿泊人数が増えた場合は、お一人につき3,900円を申し受けますので、人数が変わるときは事前にご連絡ください。',
-        en: 'Visitors who are not staying with us may use the villa until 10:00 PM.\nIf more people stay overnight than were registered, we will charge 3,900 yen per extra person, so please let us know in advance if your group size changes.'
+        ja: 'ご宿泊の方以外の施設のご利用は、22時までとさせていただいております。\nお申し出のないまま宿泊人数が増えた場合は、お一人につき4,500円を申し受けますので、人数が変わるときは事前にご連絡ください。',
+        en: 'Visitors who are not staying with us may use the villa until 10:00 PM.\nIf more people stay overnight than were registered, we will charge 4,500 yen per extra person, so please let us know in advance if your group size changes.'
       },
       kw: { ja: ['友人', '友達', 'ともだち', '来客', '訪問', '遊びに', '呼んで', '人数が増'], en: ['visitor', 'friend', 'guest who', 'come over', 'visit us'] } },
     { id: 's12', cat: 'stay',
