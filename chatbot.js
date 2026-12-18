@@ -92,8 +92,8 @@
     { id: 'y3', cat: 'yoyaku', top: 1,
       q: { ja: '支払い方法は？', en: 'How do I pay?' },
       a: {
-        ja: 'お支払いは、事前の銀行振込またはクレジットカード決済で承っております。\n・銀行振込：ご予約確定後にお送りするお振込先へお振込みください。\n・クレジットカード：ご予約確定後に、決済用のQRコードを事前にお送りいたします。\nお支払いの期限は、お申し込みから1週間以内が目安です。ご都合に合わせて調整いたしますので、お気軽にご相談ください。\nなお、現地でのお支払いは基本的に行っておりません。',
-        en: 'Please pay in advance by bank transfer or credit card.\n・Bank transfer: We will send you our bank details after your booking is confirmed.\n・Credit card: We will send you a QR code for card payment in advance after your booking is confirmed.\nAs a guide, please complete payment within one week of booking. If this is difficult, please let us know and we will adjust the deadline.\nAs a rule, we do not accept payment at the villa.'
+        ja: 'お支払いは、事前の銀行振込またはクレジットカード決済で承っております。\n・銀行振込：ご予約確定後にお送りするお振込先へお振込みください。\n・クレジットカード：ご予約確定後に、決済用のQRコードを事前にお送りいたします。\nお支払いの期限は、お申し込みから1週間以内です。\nなお、現地でのお支払いは基本的に行っておりません。',
+        en: 'Please pay in advance by bank transfer or credit card.\n・Bank transfer: We will send you our bank details after your booking is confirmed.\n・Credit card: We will send you a QR code for card payment in advance after your booking is confirmed.\nPlease complete payment within one week of booking.\nAs a rule, we do not accept payment at the villa.'
       },
       kw: { ja: ['支払', '払い', '振込', '振り込', '入金', 'かーど', 'くれじっと', '現金', '決済', '前払い', '期限', 'QR', 'きゅーあーる', 'カード'], en: ['pay', 'bank', 'transfer', 'card', 'credit', 'cash', 'deadline'] } },
     { id: 'y4', cat: 'yoyaku', top: 1,
