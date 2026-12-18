@@ -72,10 +72,10 @@
     { id: 'y4', cat: 'yoyaku', top: 1,
       q: { ja: 'キャンセル料は？', en: 'What is the cancellation policy?' },
       a: {
-        ja: 'キャンセル料は次のとおりです（宿泊料金に対して）。\n・宿泊日の前日：20％\n・宿泊日の当日：80％\n・ご連絡のない不泊：100％\nプランやオプションの内容によって条件が変わる場合があります。飛行機の欠航など、やむを得ない場合はご相談ください。\n詳しくは[特定商取引法に基づく表記]({terms})をご覧ください。',
-        en: 'Cancellation fees (based on the accommodation charge):\n・The day before your stay: 20%\n・On the day of your stay: 80%\n・No-show without notice: 100%\nConditions may differ depending on the plan or options. If your flight is cancelled or there is another unavoidable reason, please contact us.\nFor details, see our [terms page (Japanese)]({terms}).'
+        ja: 'キャンセル料は次のとおりです（宿泊料金に対して）。\n・宿泊日の8日前まで：無料\n・宿泊日の7〜5日前：20％\n・宿泊日の4〜3日前：30％\n・宿泊日の2日前〜前日：50％\n・宿泊日当日：100％\n・ご連絡のない不泊：100％\n※台風などによる航空便・船便の欠航など、やむを得ない事情がある場合は別途対応いたします。お電話（{tel}）か[公式LINE]({line})でご相談ください。',
+        en: 'Cancellation fees (based on the accommodation charge):\n・Up to 8 days before your stay: free\n・7 to 5 days before: 20%\n・4 to 3 days before: 30%\n・2 days before to the day before: 50%\n・On the day of your stay: 100%\n・No-show without notice: 100%\n*If flights or ferries are cancelled because of a typhoon or other unavoidable reasons, we will handle it separately. Please call us at 0980-79-9233 or contact us on [LINE]({line}).'
       },
-      kw: { ja: ['きゃんせる', '取り消し', '取消', '欠航', '日程変更', '返金'], en: ['cancel', 'refund', 'flight', 'no-show', 'change date'] } },
+      kw: { ja: ['きゃんせる', '取り消し', '取消', '欠航', '日程変更', '返金', '台風', '何日前'], en: ['cancel', 'refund', 'flight', 'no-show', 'change date'] } },
     { id: 'y5', cat: 'yoyaku',
       q: { ja: '何人まで泊まれる？人数が変わったら？', en: 'How many people can stay? What if our group size changes?' },
       a: {
