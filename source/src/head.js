@@ -10,6 +10,9 @@
 
   /* ===== 設定（淡い黄色を地に、文字は紺・線はゴールド。Villa Sanahama公式サイトの色に合わせています） ===== */
   var CONF = {
+    siteId: 'サナハマ',
+    /* 利用ログの送り先（GASのウェブアプリURL）。空のときは記録しません */
+    logUrl: 'https://script.google.com/macros/s/AKfycbyReR84vpFOr4DZMwuDFTW3VkSn01AjQ82pospvE0OrG1ScCpS9VC13BFqxetGWhtvayQ/exec',
     avatar: '__AVATAR__',
     tel: '0980-79-9233',
     mail: 'info@villa-sanahama.com',
