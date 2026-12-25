@@ -38,7 +38,7 @@
   var UI = {
     ja: {
       title: 'Villa Sanahama', sub: 'チャット相談｜ちはる', staff: 'スタッフ', name: 'ちはる',
-      logNote: 'いただいたご質問は、回答をよりよくするために記録しております。お名前やお電話番号などは入力しないようお願いいたします。', launcher: 'チャットで相談', placeholder: '質問を入力（例：駐車場）', send: '送信', close: '閉じる',
+      greetReply: 'こんにちは。ご質問を入力いただくか、下のボタンからお選びください。', thanksReply: 'どういたしまして。ほかにもお知りになりたいことがございましたら、お気軽にどうぞ。', logNote: 'いただいたご質問は、回答をよりよくするために記録しております。お名前やお電話番号などは入力しないようお願いいたします。', launcher: 'チャットで相談', placeholder: '質問を入力（例：駐車場）', send: '送信', close: '閉じる',
       lang: '言語', home: '最初に戻る',
       welcome: 'ようこそ', chooseLang: 'ご利用の言語を選んでください', soon: '準備中',
       greet: 'こんにちは。Villa Sanahamaスタッフのちはるです。\n知りたいことをボタンから選ぶか、下の欄に質問を入力してください。',
@@ -54,7 +54,7 @@
     },
     en: {
       title: 'Villa Sanahama', sub: 'Chat | Staff Chiharu', staff: 'Staff', name: 'Chiharu',
-      logNote: 'Questions are recorded to help us improve our answers. Please do not enter your name, phone number or other personal details.', launcher: 'Chat with us', placeholder: 'Type a question (e.g. parking)', send: 'Send', close: 'Close',
+      greetReply: 'Hello! Please type your question or choose a topic below.', thanksReply: 'You\'re welcome. If there is anything else you would like to know, please feel free to ask.', logNote: 'Questions are recorded to help us improve our answers. Please do not enter your name, phone number or other personal details.', launcher: 'Chat with us', placeholder: 'Type a question (e.g. parking)', send: 'Send', close: 'Close',
       lang: 'Language', home: 'Start over',
       welcome: 'Welcome', chooseLang: 'Please choose your language', soon: 'Coming soon',
       greet: 'Hi! I\'m Chiharu, a staff member at Villa Sanahama.\nPlease choose a topic below or type your question.',
@@ -84,7 +84,7 @@
         ja: '一棟まるごとの料金です（税込・10名様まで同じ料金）。\n【11月〜4月28日】\n・1泊目：39,000円／2泊目から：29,000円\n・11人目から：1名につき+3,900円\n【4月29日（GW）〜10月】\n・1泊目：55,000円／2泊目から：45,000円\n・11人目から：1名につき+5,500円\n※11人目からのお子様は、小学生+3,000円、幼児（布団あり）+2,000円です。\n\n2027年2月1日以降のご宿泊分から、料金が変わります（宮古島市の宿泊税を含みます）。\n【11月〜4月28日】1泊目45,000円／2泊目から35,000円（11人目から+4,500円）\n【4月29日〜10月】1泊目60,000円／2泊目から50,000円（11人目から+6,000円）\n\n[予約フォーム]({book})で日程と人数を選ぶと、料金の目安が表示されます。',
         en: 'Prices are for the whole villa (tax included, same price for up to 10 people).\n[Nov 1 - Apr 28]\n・First night: 39,000 yen / From the 2nd night: 29,000 yen\n・From the 11th person: +3,900 yen per person\n[Apr 29 (Golden Week) - Oct 31]\n・First night: 55,000 yen / From the 2nd night: 45,000 yen\n・From the 11th person: +5,500 yen per person\n*From the 11th person, children are +3,000 yen (elementary school age) and +2,000 yen (preschool age, with a futon).\n\nNew prices (including the Miyakojima City accommodation tax) apply to stays from February 1, 2027.\n[Nov 1 - Apr 28] First night 45,000 yen / From the 2nd night 35,000 yen (+4,500 yen from the 11th person)\n[Apr 29 - Oct 31] First night 60,000 yen / From the 2nd night 50,000 yen (+6,000 yen from the 11th person)\n\nSelect your dates and number of guests on the [booking form (Japanese)]({book}) to see an estimated price.'
       },
-      kw: { ja: ['料金', '値段', 'いくら', '価格', '1泊', '一泊', '宿泊費', '費用', '2027', '値上げ', '改定'], en: ['price', 'cost', 'how much', 'rate', 'fee', 'per night', 'yen', '2027'] } },
+      kw: { ja: ['料金', '値段', 'いくら', '価格', '1泊', '一泊', '宿泊費', '費用', '金額', '宿泊料', '代金', '2027', '値上げ', '改定'], en: ['price', 'cost', 'how much', 'rate', 'fee', 'per night', 'yen', '2027'] } },
     { id: 'y2', cat: 'yoyaku', top: 1,
       q: { ja: '予約・空き状況の確認をしたい', en: 'How do I book or check availability?' },
       a: {
@@ -587,7 +587,7 @@
   }
 
   function setLang(id) {
-    track('lang', id);
+    track('lang', (LANGS.filter(function (l) { return l.id === id; })[0] || {}).label || id);
     L = id;
     if (!TAB) { try { localStorage.setItem('sanahamaChatLang', id); } catch (e) {} }
     applyText();
@@ -753,7 +753,7 @@
   }
 
   function showCat(id) {
-    track('cat', id, U('cats')[id]);
+    track('cat', (UI.ja.cats && UI.ja.cats[id]) || id);
     say(U('pick'));
     var inCat = QA.filter(function (x) { return x.cat === id; });
     var list = inCat.filter(function (x) { return x.top; }).map(qChip);
@@ -771,7 +771,7 @@
 
   function answer(x, silent) {
     if (!silent) say(q(x), 'me');
-    track(silent ? 'auto' : 'answer', qLabel(x.id));
+    if (!silent) track('answer', qLabel(x.id));
     say(a(x));
     say(U('solved'));
     chips([
@@ -790,8 +790,39 @@
     menu();
   }
 
+  /* あいさつ・お礼だけの入力には、検索せずに返事をする */
+  var GREET_RE = /^(こんにちは|こんにちわ|こんばんは|こんばんわ|おはよう(ございます)?|はじめまして|よろしく(おねがいします|お願いします|おねがいいたします|お願いいたします)?|もしもし|はいさい|hello|hi|hey|hiya|goodmorning|goodafternoon|goodevening)$/;
+  var THANKS_RE = /^(ありがとう(ございます|ございました)?|ありがと|どうも(ありがとう(ございます|ございました)?)?|thanks?(alot|so much|somuch)?|thankyou(verymuch|somuch)?|thx|ty)$/;
+  function smallTalk(text) {
+    var t = normJa(text).replace(/[~〜♪☆★…]+/g, '').replace(/(さん|ちゃん|さま|様)$/, '');
+    if (GREET_RE.test(t)) return 'greet';
+    if (THANKS_RE.test(t)) return 'thanks';
+    return '';
+  }
+  /* 入力した言葉が、1つの回答のキーワードとまったく同じなら、その回答を返す */
+  function exactKw(text, lang) {
+    var en = lang === 'en';
+    var t = en ? normEn(text).trim() : normJa(text);
+    if (!t) return null;
+    var hit = index(lang).filter(function (o) { return o.kw.some(function (k) { return k.trim() === t; }); });
+    return hit.length === 1 ? hit[0].x : null;
+  }
+
   function ask(text) {
     say(text, 'me');
+    var st = smallTalk(text);
+    if (st) {
+      track('free', text, st === 'greet' ? 'あいさつ' : 'お礼');
+      say(U(st === 'greet' ? 'greetReply' : 'thanksReply'));
+      menu();
+      return;
+    }
+    var ex = exactKw(text, L);
+    if (ex) {
+      track('free', text, '回答：' + qLabel(ex.id));
+      answer(ex, true);
+      return;
+    }
     var r = search(text, L);
     /* 今の言語で見つからないときは、ほかの言語の言葉でも探す（英語画面で日本語を入力した場合など） */
     if (!r.length) {
